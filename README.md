@@ -13,7 +13,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/middlerollerdart/hexraze/releases/download/V1/WAYSTONE-TOOLKIT.zip">
+  <a href="https://github.com/middlerollerdart/waystone-toolkit/releases/download/V1/WAYSTONE-TOOLKIT.zip">
     <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Download latest release" />
   </a>
 </p>
@@ -85,7 +85,7 @@ Compatibility can vary with game updates and individual module support. Check th
 Get the latest project package from the release link below:
 
 <p align="center">
-  <a href="https://github.com/middlerollerdart/hexraze/releases/download/V1/WAYSTONE-TOOLKIT.zip">
+  <a href="https://github.com/middlerollerdart/waystone-toolkit/releases/download/V1/WAYSTONE-TOOLKIT.zip">
     <img src="https://img.shields.io/badge/GET%20WAYSTONE%20TOOLKIT-LATEST%20RELEASE-334155?style=for-the-badge&logo=github&logoColor=white" alt="Get Waystone Toolkit" />
   </a>
 </p>
